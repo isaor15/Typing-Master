@@ -6,3 +6,16 @@ words = ["watermelon", "peach", "pomegranate", "pear",
          "raspberry", "blackberry", "lemon", "grapefruit",
          "mango", "papaya", "plum", "apricot",
          "coconut", "avocado", "canteloupe", "cherry"]
+
+
+gamewords = random.sample(words, 15)
+
+print("Welcome to Typing Master! In this game you must correctly type the word shown as quickly as possible. Let's begin... ready... set... TYPE!")
+print("-----------------------------------------------------------------------------------")
+for words in gamewords:
+    print(words)
+    typing = input()
+    if typing == words:
+        print("Correct!:D")
+    else:
+        print("Wrong!:(")
