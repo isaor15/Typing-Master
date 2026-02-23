@@ -10,6 +10,9 @@ words = ["watermelon", "peach", "pomegranate", "pear",
 
 gamewords = random.sample(words, 15)
 
+mistakes = 0
+rightones = 0
+
 print("Welcome to Typing Master! In this game you must correctly type the word shown as quickly as possible. Let's begin... ready... set... TYPE!")
 print("-----------------------------------------------------------------------------------")
 for words in gamewords:
@@ -17,5 +20,10 @@ for words in gamewords:
     typing = input()
     if typing == words:
         print("Correct!:D")
+        rightones += 1
     else:
         print("Wrong!:(")
+        mistakes += 1
+
+finalscore = (rightones / (rightones + mistakes)) * 100
+
