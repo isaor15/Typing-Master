@@ -20,11 +20,12 @@ for words in gamewords:
     print(words)
     typing = input()
     if typing == words:
-        print("Correct!:D")
         rightones += 1
+        print(f"Correct!:D Right words typed: {rightones}")
     else:
-        print(f"Wrong!:( Mistakes made: {mistakes}")
         mistakes += 1
+        print(f"Wrong!:( Mistakes made: {mistakes}")
+        
 
 finalscore = (rightones / (rightones + mistakes)) * 100
 print (f"Congrats! You have an accuracy of: {finalscore}%")
