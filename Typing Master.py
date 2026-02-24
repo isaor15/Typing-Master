@@ -27,5 +27,5 @@ for words in gamewords:
         mistakes += 1
 
 finalscore = (rightones / (rightones + mistakes)) * 100
-print (f"Congrats! Your final score is: {finalscore}%")
+print (f"Congrats! You have an accuracy of: {finalscore}%")
 
