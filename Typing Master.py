@@ -8,7 +8,7 @@ words = ["watermelon", "peach", "pomegranate", "pear",
          "coconut", "avocado", "canteloupe", "cherry"]
 
 
-gamewords = random.sample(words, 10)
+gamewords = random.sample(words, 15)
 
 mistakes = 0
 rightones = 0
